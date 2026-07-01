@@ -1,0 +1,43 @@
+body{
+    background-color: khaki;
+}
+
+.card-header{
+    padding: 1rem;
+    background-color: rgb(212, 162, 227);
+}
+
+.card-header strong{
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card{ 
+       flex:1; 
+       height:100%; 
+       box-shadow: 20px 20px ;
+}
+
+.card-body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: larger;
+}
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.highlight{
+    border: 3px solid rgb(11, 11, 204);
+    transition: all 0.2s ease;
+}
